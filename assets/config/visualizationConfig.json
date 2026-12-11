@@ -5,6 +5,10 @@
       "legend": {
         "color": "#5f9b1c",
         "shape": "square"
+      },
+      "tooltip": {
+        "title": "Terra Areas",
+        "content": "On Mars, Terra refers to large geographical regions. They tend to have rugged, elevated terrain, and they contain other smaller features."
       }
     },
     {
@@ -12,6 +16,10 @@
       "legend": {
         "color": "#7f4883",
         "shape": "square"
+      },
+      "tooltip": {
+        "title": "Planitia Areas",
+        "content": "Planitias are relatively flat, and sit at a lower elevation than its surroundings. It's similar to a basin or lowland area."
       }
     },
     {
@@ -19,6 +27,10 @@
       "legend": {
         "color": "#f76707",
         "shape": "square"
+      },
+      "tooltip": {
+        "title": "Planum Areas",
+        "content": "Planum areas are relatively flat, but they tend to sit at higher elevations than their surroundings. It's similar to a raised plain or a plateau."
       }
     },
     {
@@ -26,6 +38,10 @@
       "legend": {
         "color": "#84acba",
         "shape": "square"
+      },
+      "tooltip": {
+        "title": "Chaos and Channels",
+        "content": "Aptly named, Chaos regions are jumbled, disrupted areas of terrain. Channels are long valleys carved into Mars' surface. Both are thought to be evidence of ancient water flow."
       }
     },
     {
